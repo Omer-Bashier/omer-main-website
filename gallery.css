@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+ul li a{
+      padding: 6px 10px;
+    border-radius: 20px;
+	transition:0.4s ease-in-out;
+
+}
+
+ul li a:hover{
+ background-color: #fff;
+    transform: scale(1.04);
+    color: #333333;
+}
+a{
+    text-decoration: none;
+    color: #fff;
+     
+}
+
+#home .navebar{
+
+background-color:#333333;
+position: fixed;
+width: 100%;
+z-index: 1;
+padding: 25px 30px ;
+width: 100%;
+top: 0;
+left: 0;
+border-radius: 5px;
+
+
+}
+ #home .navebar nav{
+justify-content: space-between;
+display: flex;
+align-items: center;
+
+}
+
+
+
+
+
+.container{
+    width: 100%;
+    padding:8rem 2rem 2rem 2rem;
+
+   
+   
+
+}
+
+#portrait{
+   padding-top: 4rem;
+}
+
+#portrait h2,
+#sketches h2{
+    color: #333333;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    font-family: Montserrat;
+}
+#portrait h4,
+#murals h4{
+
+ margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: #4a4a4d;
+}
+ #portrait .container,
+ #sketches .container {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 2rem;
+    aspect-ratio: 1 / 1;
+    border-radius: 10px;
+    background-color:#333333;
+    padding: 2rem;
+   
+   
+}
+ #portrait .container img,
+ #sketches .container img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    transition: all 0.3s ease;
+    box-shadow: 0 , 0 ,10px rgba(0, 0, 0, 0.5);
+    filter: grayscale(100%);
+}
+ 
+ #sketches .container img:hover{
+    transform:scale(1.1); 
+    filter: grayscale(0);
+}
+#portrait .container img:hover{
+    transform:scale(1.1); 
+    filter: grayscale(0);
+}
+
+/*murals*/
+#murals{
+    padding-top: 4rem;
+}
+#murals .container,
+#historical .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    aspect-ratio: 1 / 1;
+    border-radius: 10px;
+    background-color:#e4e4e4;
+    padding: 2rem;
+  
+}
+
+#murals .container img,
+#historical .container img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    transition: all 0.3s ease;
+    box-shadow: 0  0 10px rgba(0  0  0  0.5);
+    filter: grayscale(100%);
+}
+
+#historical .container img:hover{
+    transform:scale(1.1); 
+    filter: grayscale(0);
+}
+#murals .container img:hover{
+    transform:scale(1.1); 
+    filter: grayscale(0);
+}
+
+#murals,#portrait,#sketches,#historical {
+    text-align: center;
+}
+#murals h2,
+#historical h2{
+    margin-bottom: 2rem;
+    font-family: poppins;
+    color: #333333;
+    font-family: Montserrat;
+}
+#historical h2{
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+}
+#sketches h4,
+#historical h4{
+    margin-bottom: 1rem;
+    color: #4a4a4d;
+}
+#portrait img,
+#murals img,
+#sketches img,
+#historical img{
+    transition: transform 0.35s ease, filter 0.35s ease;
+}
+footer{
+    background-color: #222;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+
+/*mobile responcive*/
+@media(max-width: 528px){
+     #home .navebar nav ul a{
+    margin: 0 8px;
+    font-size: small;
+}
+ #home .navebar nav{
+display: flex;
+align-items: center;
+flex-direction: column;
+
+}
+
+#home .navebar nav a{
+    margin-bottom: 1rem;
+}
+
+  #murals .container,
+#historical .container,
+#portrait .container,
+#sketches .container{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+} 
+
+#historical h2,
+#sketches h2,
+#murals h2{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    font-size: 20px;
+}
+#portrait h2{
+    margin-top: 5rem;
+}
+#portrait h2 {
+    margin-top: 0rem;
+}
+
+}
+
